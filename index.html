@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List - Proyecto 13</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1>To do App</h1>
+    </nav>
+
+    <main class="container">
+        <form id="task-form" class="input-card" novalidate>
+            <input type="text" id="input-box" placeholder="Escribe una tarea..." autocomplete="off">
+            <button type="submit" id="add-btn">Agregar</button>
+            <p id="alert-msg" class="alert-msg"></p>
+        </form>
+
+        <p id="empty-message">No hay tareas registradas.</p>
+
+        <ul id="list-container"></ul>
+    </main>
+
+    <template id="task-template">
+        <li>
+            <span class="task-text"></span>
+            <div class="btn-group">
+                <button type="button" class="btn-action btn-toggle">Completar</button>
+                <button type="button" class="btn-action btn-delete">Eliminar</button>
+            </div>
+        </li>
+    </template>
+
+    <footer>Brandon Rodriguez Castillo - Grupo 5F</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
